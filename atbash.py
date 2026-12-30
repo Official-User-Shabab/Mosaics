@@ -1,5 +1,17 @@
 """
+Advantages:
 
+Very easy to understand and use.
+Does not require a key.
+Quick to encrypt and decrypt messages.
+Can be done by hand without any special tools.
+
+Disadvantages:
+
+Very easy to crack because the substitution pattern is fixed.
+Provides very little security.
+Letter frequencies remain the same, making it vulnerable to frequency analysis.
+Anyone who knows the Atbash method can easily decode the message.
 """
 
 def atbash(plain_text):

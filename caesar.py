@@ -1,5 +1,17 @@
 """
+Advantages:
 
+Simple to understand and use.
+Easy and quick to encrypt and decrypt messages.
+Only requires a shift number as a key.
+Can be done by hand without special equipment.
+
+Disadvantages:
+
+Very easy to crack because there are only 25 possible shifts.
+Provides very little security.
+Vulnerable to frequency analysis.
+Does not hide patterns or repeated letters in the original message.
 """
 
 def caesarEncrypt(text, shift):

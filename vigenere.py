@@ -1,5 +1,17 @@
 """
+Advantages:
 
+More secure than Atbash and Caesar ciphers.
+Uses a keyword to encrypt messages, making it harder to crack.
+Has multiple possible letter substitutions rather than just one fixed substitution.
+Makes frequency analysis more difficult.
+
+Disadvantages:
+
+More complicated to use than Atbash and Caesar ciphers.
+Both the sender and receiver need to know the keyword.
+Repeated keywords can create patterns that make the cipher vulnerable to attacks.
+Can be cracked using techniques such as the Kasiski examination and frequency analysis.
 """
 
 def vigenereEncrypt(plain_text, key):

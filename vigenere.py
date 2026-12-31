@@ -18,7 +18,7 @@ def vigenereEncrypt(plain_text, key):
 
     cipher_text = ""
 
-    for i in range(0, len(plain_text)):
+    for i in range(len(plain_text)):
 
         char = i
 
